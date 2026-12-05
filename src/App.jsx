@@ -97,7 +97,7 @@ export default function App() {
   ), [students, query]);
 
   return <main className="app-shell">
-    <header className="topbar"><a className="brand" href="#"><span className="brand-icon"><GraduationCap size={23}/></span><span>Campus<span className="brand-light">Desk</span></span></a><span className="top-label">STUDENT MANAGEMENT</span></header>
+    <header className="topbar"><a className="brand" href="#"><span className="brand-icon"><GraduationCap size={23}/></span><span>Sesh's-<span className="brand-light">Desk</span></span></a><span className="top-label">STUDENT MANAGEMENT</span></header>
     <section className="intro"><div><span className="eyebrow">ADMINISTRATION / STUDENTS</span><h1>Student <em>directory</em></h1><p>Register, organize, and manage student records in one place.</p></div><div className="total-card"><span className="total-icon"><Users size={20}/></span><div><strong>{students.length}</strong><small>Registered students</small></div></div></section>
     {notice && <div className="notice" role="status">{notice}</div>}
     <section className="workspace">
