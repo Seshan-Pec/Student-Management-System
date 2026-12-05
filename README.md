@@ -24,7 +24,7 @@ A responsive Student Registration and Management Application developed using Rea
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Seshan-Pec/Student-Management-System?utm_source=chatgpt.com](https://github.com/Seshan-Pec/Student-Management-System/tree/main
+   git clone https://github.com/Seshan-Pec/Student-Management-System
    ```
 
 2. Navigate to the project folder:
