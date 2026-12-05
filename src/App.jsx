@@ -108,6 +108,6 @@ export default function App() {
         <p className="table-foot">Student records are stored in this browser using local storage.</p>
       </section>
     </section>
-    <footer>CampusDesk <span>·</span> Student Registration & Management</footer>
+    <footer>Sesh's-Desk <span>·</span> Student Registration & Management</footer>
   </main>;
 }
